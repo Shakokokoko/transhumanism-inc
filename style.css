@@ -9,7 +9,7 @@ section{padding:5rem 5vw;max-width:1200px;margin:auto}.hero{display:grid;grid-te
 details{border-top:1px solid var(--line);padding:1.15rem 0}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font:500 1rem Unbounded;list-style:none;color:#dce8df}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;color:var(--acc)}details[open] summary:after{content:'−'}details p{max-width:48em;color:var(--mut);margin:.8rem 0 0}input[type=search]{width:100%;max-width:440px;padding:.9rem 1.1rem;border-radius:3px;border:1px solid var(--line);background:#101a15;color:var(--ink);font:inherit;margin:.8rem 0 1rem}dl{margin:0}dt{font-weight:700;color:var(--acc2);margin-top:1.25rem}dd{margin:.2rem 0 0;color:var(--mut);max-width:48em}.q{border-top:1px solid var(--line);padding:1.2rem 0}.q p{margin:0 0 .7rem}.sc{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;font-size:.82rem;color:var(--mut)}.sc button{width:2.6rem;height:2.6rem;border-radius:3px;border:1px solid var(--line);background:#111c16;color:var(--ink);font:600 1rem Manrope;cursor:pointer}.sc button[aria-pressed=true]{background:#8ac5a5;color:#07100b;border-color:#8ac5a5}.sc button.o{width:auto;border-radius:3px;padding:0 1rem;min-height:2.6rem;height:auto;text-align:left}#res{margin-top:1.2rem;font-weight:600;min-height:3em;color:var(--acc2)}.spravka{border:1px solid rgba(196,173,120,.45);background:rgba(196,173,120,.06);border-radius:4px;padding:1.2rem 1.4rem;margin:1.5rem 0;max-width:48em;color:#c6d1c9}.spravka b{font-family:Unbounded;color:var(--gold)}ul.l{padding-left:1.1rem;max-width:48em}ul.l li{margin:.5rem 0;color:var(--mut)}footer{border-top:1px solid var(--line);padding:2.5rem 5vw;color:#718279;font-size:.78rem;text-align:center;letter-spacing:.02em}
 @media(max-width:760px){header{align-items:flex-start}nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:.25rem}nav a{font-size:.78rem}.hero{grid-template-columns:1fr;min-height:0;padding-top:2.5rem;gap:1rem}.hero h1{max-width:12ch}.orb{order:-1;max-width:270px}section{padding:3.4rem 5vw}.note{font-size:.7rem}}@media(prefers-reduced-motion:reduce){.orb img{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
 
-/* TRANSHUMANISM INC. — tri-accent system: gold / neural cyan / signal burgundy */
+/* TRANSHUMANISM INC. – tri-accent system: gold / neural cyan / signal burgundy */
 :root{
   --gold:#d2b16f;
   --gold-bright:#f0d49a;
@@ -58,7 +58,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
   .grid>div:nth-child(3n):hover{border-color:rgba(169,71,89,.58)}
 }
 
-/* HOME PAGE — immersive corporate landing page */
+/* HOME PAGE – immersive corporate landing page */
 .home-page{background:radial-gradient(ellipse at 76% 24%,rgba(31,92,76,.22),transparent 34rem),radial-gradient(ellipse at 12% 58%,rgba(169,71,89,.07),transparent 32rem),#070b0a;overflow-x:hidden}
 .site-header{min-height:76px;padding: .85rem 5vw;gap:1.5rem}
 .brand{display:flex;align-items:center;gap:.7rem;color:var(--gold-bright);font:600 .76rem Unbounded,sans-serif;letter-spacing:.055em;white-space:nowrap}
@@ -134,7 +134,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 @media(prefers-reduced-motion:reduce){.brain-stage img{animation:none}}
 
 
-/* HOMEPAGE LAYOUT FIX — prevent headline, copy and neural capsule collisions */
+/* HOMEPAGE LAYOUT FIX – prevent headline, copy and neural capsule collisions */
 .home-hero{
   grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
   column-gap:clamp(2rem,4vw,4.5rem);
@@ -177,7 +177,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
   .hero-primary{max-width:100%;}
 }
 
-/* FINAL MANIFESTO LAYOUT PATCH — keep the long heading inside its own column */
+/* FINAL MANIFESTO LAYOUT PATCH – keep the long heading inside its own column */
 .home-manifesto{
   display:grid;
   grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
@@ -217,7 +217,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* BOOK SLOGAN HOMEPAGE — editorial hierarchy and collision-safe layout */
+/* BOOK SLOGAN HOMEPAGE – editorial hierarchy and collision-safe layout */
 .book-slogan-hero{
   grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);
   align-items:center;
@@ -341,7 +341,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* BANK PAGE — restrained corporate catalogue */
+/* BANK PAGE – restrained corporate catalogue */
 .bank-page{background:radial-gradient(ellipse at 78% 4%,rgba(34,92,75,.17),transparent 34rem),#080d0c}
 .bank-page .site-header{padding:1rem 5vw;gap:1.2rem}
 .bank-brand{display:flex;align-items:center;gap:.7rem;color:#e7eee9;font:600 .68rem Unbounded,sans-serif;letter-spacing:.08em;white-space:nowrap}
@@ -434,7 +434,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 @media(prefers-reduced-motion:reduce){.experience-card>img{transition:none}}
 
 
-/* SHARED CORPORATE HEADER — one navigation system across every page */
+/* SHARED CORPORATE HEADER – one navigation system across every page */
 .site-header{
   position:sticky;
   top:env(safe-area-inset-top,0px);
@@ -549,7 +549,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* BANK CARD CAROUSEL — optional interaction experiment */
+/* BANK CARD CAROUSEL – optional interaction experiment */
 .experience-carousel{
   position:relative;
   display:grid;
@@ -641,7 +641,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* CARBON ERA — historical archive page */
+/* CARBON ERA – historical archive page */
 .history-page{background:radial-gradient(ellipse at 78% 12%,rgba(22,91,78,.16),transparent 34rem),radial-gradient(ellipse at 8% 58%,rgba(123,44,67,.08),transparent 30rem),var(--bg)}
 .history-page .note{display:flex;justify-content:center;gap:.45rem;flex-wrap:wrap}
 .carbon-main{max-width:none;padding:0;overflow:hidden}
@@ -764,7 +764,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* CARBON ERA HERO — separated visual and headline columns */
+/* CARBON ERA HERO – separated visual and headline columns */
 @media (min-width: 651px) {
   .carbon-hero {
     grid-template-columns: minmax(300px, .78fr) minmax(0, 1.22fr);
@@ -834,7 +834,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* CARBON ERA HERO — image left, complete right-aligned editorial copy */
+/* CARBON ERA HERO – image left, complete right-aligned editorial copy */
 @media (min-width: 651px) {
   .carbon-hero {
     display: grid;
@@ -948,7 +948,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* CARBON ERA HERO — clean typographic composition, no overlapping artwork */
+/* CARBON ERA HERO – clean typographic composition, no overlapping artwork */
 .carbon-hero {
   display: flex;
   flex-direction: column;
@@ -1032,7 +1032,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* CARBON ERA — centered hero heading group only */
+/* CARBON ERA – centered hero heading group only */
 .history-page .carbon-hero .carbon-kicker {
   justify-content: center;
   text-align: center;
@@ -1046,7 +1046,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* CARBON ERA — precise hero alignment */
+/* CARBON ERA – precise hero alignment */
 .history-page .carbon-hero-copy {
   width: 100%;
   max-width: none;
@@ -1093,7 +1093,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* HEV GLOSSARY — visual language aligned with the main Transhumanism Inc. pages */
+/* HEV GLOSSARY – visual language aligned with the main Transhumanism Inc. pages */
 .glossary-page .hev-main { max-width:none; padding:0; }
 .glossary-page .hev-hero {
   width:100%; max-width:none; min-height:590px; margin:0; padding:clamp(3.5rem,7vw,6.5rem) 7vw 2rem;
@@ -1183,7 +1183,7 @@ footer{border-top-color:rgba(100,217,237,.2)}
 }
 
 
-/* Yandex Forms integration — survey response terminal */
+/* Yandex Forms integration – survey response terminal */
 .survey-form-page .survey-shell {max-width:1120px;margin:0 auto;padding:3rem 5vw 5rem}
 .survey-form-page .survey-back {display:inline-block;color:var(--gold);font-size:.62rem;font-weight:700;letter-spacing:.14em;margin:0 0 2.5rem}
 .survey-form-page .survey-heading {position:relative;text-align:center;padding:2rem 0 2.5rem}
@@ -1201,4 +1201,407 @@ footer{border-top-color:rgba(100,217,237,.2)}
  .survey-form-page .survey-heading {padding:1.2rem 0 1.8rem}
  .survey-form-page .survey-frame-top {font-size:.48rem}
  .survey-form-page .survey-frame-wrap iframe {min-height:900px}
+}
+
+
+/* ==========================================================================
+   FINAL INTERACTIVE MODULES – BANK CONTRACT, HEV FILTERS, TESTS & RESULTS
+   ========================================================================== */
+
+/* Bank interactive configurator & add-ons */
+.bank-sim-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font: 700 .68rem Manrope, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--cyan-soft);
+  border: 1px solid rgba(100,217,237,.35);
+  background: rgba(100,217,237,.08);
+  padding: .45rem .85rem;
+  margin-bottom: 1.2rem;
+}
+.bank-sim-badge b { color: var(--gold-bright); }
+
+.bank-addons {
+  margin-top: 1.8rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+.bank-addons-title {
+  font: 700 .66rem Manrope, sans-serif;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 .9rem;
+}
+.addon-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: .75rem;
+}
+.addon-item {
+  display: flex;
+  align-items: flex-start;
+  gap: .65rem;
+  padding: .85rem .95rem;
+  border: 1px solid var(--line);
+  background: rgba(10,17,14,.75);
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+.addon-item:hover {
+  border-color: rgba(210,177,111,.55);
+  background: rgba(20,32,27,.85);
+}
+.addon-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: .15rem 0 0;
+  accent-color: var(--gold);
+  flex: 0 0 auto;
+}
+.addon-item span {
+  display: block;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.addon-item small {
+  display: block;
+  margin-top: .25rem;
+  font-size: .72rem;
+  color: var(--mut);
+  line-height: 1.4;
+}
+.bank-summary-bar {
+  margin-top: 1.6rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.bank-price-box {
+  font-size: .74rem;
+  color: var(--mut);
+  letter-spacing: .04em;
+}
+.bank-price-box strong {
+  display: block;
+  font: 600 1.35rem Unbounded, sans-serif;
+  color: var(--gold-bright);
+  margin-top: .2rem;
+}
+.bank-contract-btn {
+  margin: 0;
+  padding: .95rem 1.5rem;
+  font-size: .74rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+/* Modal for Contract Signing */
+.ti-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(4, 8, 7, .86);
+  backdrop-filter: blur(10px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+}
+.ti-modal-backdrop.is-open { display: flex; }
+.ti-modal {
+  width: min(100%, 640px);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: linear-gradient(155deg, #131f1a, #090f0d);
+  border: 1px solid rgba(210,177,111,.45);
+  box-shadow: 0 30px 90px rgba(0,0,0,.75);
+  padding: clamp(1.4rem, 4vw, 2.2rem);
+  position: relative;
+}
+.ti-modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--mut);
+  width: 34px;
+  height: 34px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.ti-modal-close:hover { color: #fff; border-color: var(--cyan); }
+.ti-modal-kicker {
+  font: 700 .6rem Manrope, sans-serif;
+  letter-spacing: .18em;
+  color: var(--cyan);
+  margin: 0 0 .6rem;
+}
+.ti-modal h3 {
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  color: var(--gold-bright);
+  margin-bottom: 1rem;
+}
+.ti-contract-details {
+  border: 1px solid var(--line);
+  background: rgba(8,13,12,.7);
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+  font-size: .86rem;
+  line-height: 1.65;
+}
+.ti-contract-details b { color: var(--cyan-soft); }
+.ti-fine-print {
+  font-size: .74rem;
+  color: #8b9d94;
+  line-height: 1.6;
+  border-left: 2px solid var(--wine);
+  padding-left: .9rem;
+  margin: 1rem 0 1.4rem;
+}
+.ti-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  align-items: center;
+}
+.ti-btn-ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--mut);
+  padding: .85rem 1.2rem;
+  font: 600 .74rem Manrope, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.ti-btn-ghost:hover { border-color: var(--cyan); color: #fff; }
+.ti-reality-reveal {
+  margin-top: 1.2rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid rgba(100,217,237,.35);
+  background: rgba(100,217,237,.06);
+  font-size: .86rem;
+  line-height: 1.65;
+}
+.ti-reality-reveal b { color: var(--gold-bright); }
+
+/* HEV Glossary Filters & Tags */
+.hev-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin: .9rem 0 .4rem;
+}
+.hev-filter-btn {
+  background: rgba(12,20,17,.9);
+  border: 1px solid var(--line);
+  color: var(--mut);
+  padding: .48rem .9rem;
+  font: 700 .66rem Manrope, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all .2s;
+}
+.hev-filter-btn:hover { border-color: var(--cyan); color: #fff; }
+.hev-filter-btn.is-active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #0b110f;
+}
+.hev-term-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: .65rem 0 0 3rem;
+}
+.hev-tag {
+  font: 700 .56rem Manrope, sans-serif;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  padding: .22rem .55rem;
+  border: 1px solid rgba(100,217,237,.3);
+  color: var(--cyan-soft);
+  background: rgba(100,217,237,.06);
+}
+.hev-tag.tag-proto {
+  border-color: rgba(210,177,111,.35);
+  color: var(--gold-bright);
+  background: rgba(210,177,111,.06);
+}
+.hev-proto-line {
+  margin: .65rem 0 0 3rem;
+  font-size: .8rem;
+  color: #b7c8bf;
+  line-height: 1.6;
+}
+.hev-proto-line strong { color: var(--cyan-soft); font-weight: 700; }
+@media(max-width:430px) {
+  .hev-term-tags, .hev-proto-line { margin-left: 0; }
+}
+
+/* Interactive Tests & Survey Results on surveys.html */
+.results-section, .interactive-tests-section {
+  border-top: 1px solid var(--line);
+  padding-top: 4rem;
+}
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1.8rem;
+}
+.result-card {
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, rgba(19,31,26,.92), rgba(10,16,13,.96));
+  padding: 1.4rem 1.5rem;
+}
+.result-card h3 {
+  font-size: .95rem;
+  color: var(--gold-bright);
+  margin-bottom: 1rem;
+}
+.bar-row { margin-bottom: .9rem; }
+.bar-row:last-child { margin-bottom: 0; }
+.bar-head {
+  display: flex;
+  justify-content: space-between;
+  gap: .6rem;
+  font-size: .78rem;
+  color: var(--ink);
+  margin-bottom: .32rem;
+}
+.bar-head b { color: var(--cyan-soft); white-space: nowrap; }
+.bar-track {
+  height: 8px;
+  background: rgba(255,255,255,.08);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--gold));
+  border-radius: 4px;
+}
+.bar-fill.fill-wine {
+  background: linear-gradient(90deg, var(--wine), var(--wine-soft));
+}
+.results-takeaway {
+  margin-top: 1.6rem;
+  padding: 1.25rem 1.45rem;
+  border: 1px solid rgba(210,177,111,.42);
+  background: rgba(210,177,111,.06);
+  font-size: .92rem;
+  line-height: 1.7;
+  color: #dbe6df;
+}
+.results-takeaway b { color: var(--gold-bright); }
+
+/* Interactive Quiz Cards */
+.quiz-box {
+  margin-top: 2rem;
+  border: 1px solid rgba(100,217,237,.28);
+  background: linear-gradient(145deg, rgba(16,27,23,.95), rgba(9,15,12,.98));
+  padding: clamp(1.4rem, 3.5vw, 2.2rem);
+}
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin-bottom: 1.2rem;
+}
+.quiz-progress {
+  font: 700 .66rem Manrope, sans-serif;
+  letter-spacing: .16em;
+  color: var(--gold);
+}
+.quiz-question {
+  font: 500 clamp(1.05rem, 2vw, 1.35rem)/1.45 Unbounded, Manrope, sans-serif;
+  color: #eef4f0;
+  margin: 0 0 1.2rem;
+}
+.quiz-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.quiz-opt-btn {
+  flex: 1 1 200px;
+  padding: .9rem 1.15rem;
+  border: 1px solid var(--line);
+  background: rgba(11,19,16,.9);
+  color: var(--ink);
+  font: 600 .86rem Manrope, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .2s, background .2s, transform .15s;
+}
+.quiz-opt-btn:hover:not(:disabled) {
+  border-color: var(--cyan);
+  background: rgba(100,217,237,.08);
+  transform: translateY(-2px);
+}
+.quiz-opt-btn.is-correct {
+  border-color: #34d399;
+  background: rgba(52,211,153,.14);
+  color: #fff;
+}
+.quiz-opt-btn.is-wrong {
+  border-color: var(--wine-soft);
+  background: rgba(169,71,89,.18);
+  color: #fff;
+}
+.quiz-feedback {
+  margin-top: 1.1rem;
+  padding: 1rem 1.15rem;
+  border-left: 2px solid var(--gold);
+  background: rgba(210,177,111,.06);
+  font-size: .86rem;
+  line-height: 1.65;
+  color: #d3dfd7;
+  display: none;
+}
+.quiz-feedback.is-visible { display: block; }
+.quiz-feedback b { color: var(--gold-bright); }
+.quiz-next-btn {
+  margin-top: 1rem;
+  display: none;
+}
+.quiz-next-btn.is-visible { display: inline-flex; }
+
+/* Elsinore research blocks */
+.elsinore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2.5rem;
+}
+.elsinore-card {
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, rgba(19,31,26,.92), rgba(10,16,13,.96));
+  padding: 1.35rem 1.45rem;
+}
+.elsinore-card h4 {
+  font: 600 .9rem Unbounded, sans-serif;
+  color: var(--gold-bright);
+  margin: 0 0 .6rem;
+}
+.elsinore-card p {
+  font-size: .85rem;
+  color: var(--mut);
+  margin: 0;
+  line-height: 1.65;
 }
