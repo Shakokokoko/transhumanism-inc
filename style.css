@@ -1605,3 +1605,326 @@ footer{border-top-color:rgba(100,217,237,.2)}
   margin: 0;
   line-height: 1.65;
 }
+
+
+/* ==========================================================================
+   TYPOGRAPHY & READABILITY UPGRADE (No micro-fonts, clean visual hierarchy)
+   ========================================================================== */
+html { font-size: 16px; }
+body { font-size: 1rem; line-height: 1.68; }
+
+/* Upgrade all small labels & kickers to a crisp, comfortable 0.78rem–0.85rem */
+.note, .home-note { font-size: .82rem !important; }
+.site-header nav { font-size: .82rem !important; gap: clamp(.65rem, 1.3vw, 1.25rem) !important; }
+.site-header .header-access { font-size: .76rem !important; }
+.eyebrow, .hero-kicker, .hero-index, .bank-eyebrow, .carbon-kicker,
+.carbon-overline, .carbon-section-label, .entry-meta, .entry-tag,
+.glossary-page .hev-kicker, .glossary-page .hev-overline,
+.survey-form-page .survey-kicker, .survey-form-page .survey-index,
+.bank-addons-title, .ti-modal-kicker, .quiz-progress {
+  font-size: .78rem !important;
+  letter-spacing: .12em !important;
+}
+
+.portal-number, .portal-link { font-size: .76rem !important; }
+.portal-card p { font-size: .92rem !important; }
+
+.experience-copy p { font-size: .78rem !important; }
+.bank-discreet-note { font-size: .82rem !important; }
+.addon-item span { font-size: .9rem !important; }
+.addon-item small { font-size: .8rem !important; }
+.ti-fine-print { font-size: .82rem !important; }
+
+.glossary-page .hev-search-wrap label { font-size: .76rem !important; }
+.glossary-page #hev-count { font-size: .78rem !important; }
+.glossary-page .hev-term dt { font-size: 1.02rem !important; }
+.glossary-page .hev-term dd { font-size: .94rem !important; }
+.glossary-page .hev-tag { font-size: .72rem !important; }
+.glossary-page .hev-proto-line { font-size: .88rem !important; }
+.glossary-page .hev-corporate-note > span { font-size: .72rem !important; }
+.glossary-page .hev-corporate-note p { font-size: .86rem !important; }
+
+.home-footer, .bank-footer, .carbon-footer { font-size: .78rem !important; }
+.home-disclaimer p:last-child { font-size: .88rem !important; }
+.book-slogan-hero .brain-caption { font-size: .82rem !important; }
+
+/* Catalog Table on Elsinore */
+.catalog-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .86rem;
+  line-height: 1.55;
+  text-align: left;
+  margin-top: .5rem;
+}
+.catalog-table th {
+  background: rgba(23, 37, 31, .95);
+  color: var(--gold-bright);
+  font: 600 .78rem Unbounded, Manrope, sans-serif;
+  padding: .85rem .9rem;
+  border-bottom: 1px solid rgba(210, 177, 111, .4);
+  white-space: nowrap;
+}
+.catalog-table td {
+  padding: .85rem .9rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--mut);
+  vertical-align: top;
+}
+.catalog-table td b { color: var(--ink); }
+.catalog-table td small { color: var(--cyan-soft); font-size: .76rem; }
+.catalog-table tr:hover td { background: rgba(100, 217, 237, .04); }
+
+
+/* ==========================================================================
+   V6 POLISH: CLEAN CARBON CONTEXT, BANK SIM DOSSIER & HEV ACCORDION
+   ========================================================================== */
+
+/* 1. History: remove empty left column after deleting ARCHIVE NOTE */
+.carbon-context {
+  display: block !important;
+  max-width: 960px !important;
+}
+.carbon-context-copy {
+  max-width: 100% !important;
+}
+.carbon-section-label {
+  justify-content: flex-start !important;
+}
+
+/* 2. Bank: Interactive Reality Dossier */
+.sim-dossier {
+  margin-top: 1.5rem;
+  padding: clamp(1.35rem, 3vw, 2rem);
+  border: 1px solid rgba(210, 177, 111, .35);
+  background: linear-gradient(145deg, rgba(19, 32, 27, .94), rgba(9, 15, 13, .98));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .35);
+}
+.sim-dossier-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.sim-dossier-book {
+  display: block;
+  font: 700 .76rem Manrope, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--cyan-soft);
+  margin-bottom: .35rem;
+}
+.sim-dossier-head h3 {
+  font-size: clamp(1.25rem, 2.3vw, 1.7rem);
+  color: var(--gold-bright);
+  margin: 0;
+}
+.sim-dossier-go {
+  font: 700 .78rem Manrope, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  border-bottom: 1px solid rgba(210, 177, 111, .45);
+  padding-bottom: .25rem;
+}
+.sim-dossier-go:hover { color: #fff; border-color: var(--cyan); }
+.sim-dossier-desc {
+  color: #dce7e1;
+  font-size: .96rem;
+  line-height: 1.72;
+  margin: 0 0 1.1rem;
+}
+.sim-dossier-quote {
+  margin: 0 0 1.25rem;
+  padding: .9rem 1.2rem;
+  border-left: 2px solid var(--gold);
+  background: rgba(210, 177, 111, .06);
+  color: #eef4f0;
+  font-style: italic;
+  font-size: .94rem;
+  line-height: 1.65;
+}
+.sim-dossier-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+.sim-dossier-box {
+  padding: .95rem 1.1rem;
+  border: 1px solid var(--line);
+  background: rgba(8, 13, 12, .65);
+}
+.sim-dossier-box span {
+  display: block;
+  font: 700 .74rem Manrope, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--cyan-soft);
+  margin-bottom: .4rem;
+}
+.sim-dossier-box p {
+  margin: 0;
+  font-size: .88rem;
+  color: var(--mut);
+  line-height: 1.6;
+}
+.sim-dossier-warn {
+  border-color: rgba(169, 71, 89, .4);
+  background: rgba(169, 71, 89, .06);
+}
+.sim-dossier-warn span { color: var(--wine-soft); }
+
+/* 3. HEV Glossary: Interactive Expandable Cards */
+.glossary-page .hev-term {
+  cursor: pointer;
+}
+.glossary-page .hev-term.is-open {
+  border-color: rgba(210, 177, 111, .55);
+  background: linear-gradient(145deg, rgba(22, 37, 31, .98), rgba(10, 17, 14, .98));
+}
+.glossary-page .hev-extra {
+  display: none;
+  margin-top: .9rem;
+  padding-top: .9rem;
+  border-top: 1px dashed rgba(176, 211, 190, .18);
+}
+.glossary-page .hev-term.is-open .hev-extra {
+  display: block;
+}
+.glossary-page .hev-book-quote {
+  margin: 0 0 .85rem 3rem;
+  padding: .75rem 1rem;
+  border-left: 2px solid var(--cyan);
+  background: rgba(100, 217, 237, .05);
+  color: #e4efe8;
+  font-style: italic;
+  font-size: .88rem;
+  line-height: 1.65;
+}
+@media(max-width:430px) {
+  .glossary-page .hev-book-quote { margin-left: 0; }
+}
+
+
+/* ==========================================================================
+   V7 TYPOGRAPHY SCALE-UP (Comfortable, large text for defense & projector)
+   + QUOTE ATTRIBUTION STYLING
+   ========================================================================== */
+html { font-size: 18px !important; }
+body { font-size: 1.02rem !important; line-height: 1.72 !important; }
+
+/* Keep huge hero headings balanced so scaling html to 18px doesn't blow them up */
+.book-slogan-hero h1.book-hero-title { font-size: clamp(2.3rem, 4.4vw, 4.4rem) !important; }
+.bank-intro h1 { font-size: clamp(2.3rem, 4.8vw, 4.4rem) !important; }
+.carbon-hero h1 { font-size: clamp(2.6rem, 6.5vw, 5.6rem) !important; }
+.glossary-page .hev-hero h1 { font-size: clamp(2.6rem, 6.8vw, 5.8rem) !important; }
+
+/* Header, nav & disclaimer */
+.site-header .brand { font-size: .84rem !important; }
+.site-header nav { font-size: .92rem !important; gap: clamp(.7rem, 1.3vw, 1.35rem) !important; flex-wrap: wrap; }
+.site-header .header-access { font-size: .82rem !important; padding: .65rem .95rem !important; }
+.note, .home-note { font-size: .9rem !important; line-height: 1.55 !important; }
+
+/* Main body copy, leads & descriptions */
+.hero-lead, .bank-lead, .lead, .carbon-deck, .glossary-page .hev-lead {
+  font-size: clamp(1.1rem, 1.5vw, 1.32rem) !important;
+  line-height: 1.62 !important;
+}
+.hero-description, .bank-sublead, .carbon-intro, .glossary-page .hev-intro,
+.manifesto-copy p, .manifesto-copy .muted-copy, .bank-section-head > p,
+.bank-tier-heading > p:last-child, .carbon-context-copy p,
+.carbon-archive-heading > p, .carbon-entry-body > p, .carbon-details p,
+.glossary-page .hev-section-heading > p, .survey-form-page .survey-description {
+  font-size: 1rem !important;
+  line-height: 1.75 !important;
+}
+
+/* Cards, portals, glossary, surveys, elsinore */
+.portal-number, .portal-link { font-size: .84rem !important; }
+.portal-card p { font-size: .98rem !important; max-width: 100% !important; }
+.hero-primary, .hero-secondary, .bank-cta, .carbon-jump, .glossary-page .hev-back, .btn {
+  font-size: .88rem !important;
+}
+.hero-footnote { font-size: .86rem !important; letter-spacing: .06em !important; }
+.book-slogan-hero .brain-caption { font-size: .9rem !important; }
+.home-disclaimer h2 { font-size: 1.2rem !important; }
+.home-disclaimer p:last-child { font-size: .96rem !important; }
+
+/* Bank page */
+.experience-copy p { font-size: .86rem !important; }
+.bank-discreet-note { font-size: .9rem !important; }
+.bank-sim-badge { font-size: .84rem !important; }
+.bank-addons-title { font-size: .86rem !important; }
+.addon-item span { font-size: 1rem !important; }
+.addon-item small { font-size: .88rem !important; }
+.bank-price-box { font-size: .88rem !important; }
+.tier small { font-size: .96rem !important; line-height: 1.6 !important; }
+.sim-dossier-book { font-size: .84rem !important; }
+.sim-dossier-desc { font-size: 1.02rem !important; }
+.sim-dossier-quote { font-size: 1rem !important; }
+.sim-dossier-box span { font-size: .84rem !important; }
+.sim-dossier-box p { font-size: .96rem !important; }
+.sim-dossier-go { font-size: .86rem !important; }
+.ti-contract-details, .ti-reality-reveal { font-size: .96rem !important; }
+.ti-fine-print { font-size: .9rem !important; }
+
+/* History page */
+.carbon-timeline-track a { font-size: .9rem !important; }
+.carbon-section-label, .entry-meta, .entry-meta b, .entry-tag { font-size: .82rem !important; }
+.carbon-details summary { font-size: .88rem !important; }
+
+/* Glossary HEV */
+.glossary-page .hev-search-wrap label { font-size: .84rem !important; }
+.glossary-page .hev-search-field input { font-size: 1.05rem !important; }
+.glossary-page #hev-count { font-size: .84rem !important; }
+.hev-filter-btn { font-size: .82rem !important; padding: .55rem 1rem !important; }
+.glossary-page .hev-term dt { font-size: 1.1rem !important; }
+.glossary-page .hev-term-number { font-size: .82rem !important; }
+.glossary-page .hev-term dd { font-size: 1rem !important; }
+.glossary-page .hev-tag { font-size: .78rem !important; }
+.glossary-page .hev-book-quote { font-size: .96rem !important; }
+.glossary-page .hev-proto-line { font-size: .95rem !important; }
+.glossary-page .hev-corporate-note > span { font-size: .8rem !important; }
+.glossary-page .hev-corporate-note p { font-size: .94rem !important; }
+
+/* Surveys & Tests */
+.grid p { font-size: .98rem !important; }
+.result-card h3 { font-size: 1.05rem !important; }
+.bar-head { font-size: .92rem !important; }
+.results-takeaway { font-size: 1rem !important; }
+.quiz-progress { font-size: .84rem !important; }
+.quiz-opt-btn { font-size: .96rem !important; }
+.quiz-feedback { font-size: .96rem !important; }
+.survey-form-page .survey-back { font-size: .86rem !important; }
+.survey-form-page .survey-footnote { font-size: .88rem !important; }
+
+/* Elsinore & Catalog Table */
+.elsinore-card h4 { font-size: 1rem !important; }
+.elsinore-card p { font-size: .96rem !important; }
+.spravka { font-size: .98rem !important; }
+ul.l li, ol.l li, dd { font-size: .96rem !important; }
+dt { font-size: 1.04rem !important; }
+.catalog-table { font-size: .94rem !important; line-height: 1.6 !important; }
+.catalog-table th { font-size: .84rem !important; }
+.catalog-table td small { font-size: .84rem !important; }
+
+/* Footer */
+.home-footer, .bank-footer, .carbon-footer { font-size: .88rem !important; }
+
+/* Quote source attribution (<cite class="quote-src">) */
+.quote-src {
+  display: block;
+  margin-top: .5rem;
+  font-style: normal;
+  font-weight: 600;
+  font-size: .86rem;
+  color: var(--gold-bright);
+  letter-spacing: .02em;
+}
+.quote-src-banner {
+  margin-top: .7rem;
+  font-size: .92rem;
+  color: var(--cyan-soft);
+}
