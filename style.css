@@ -1928,3 +1928,79 @@ dt { font-size: 1.04rem !important; }
   font-size: .92rem;
   color: var(--cyan-soft);
 }
+
+
+/* ==========================================================================
+   V8 PROJECTOR-SAFE LARGE TYPOGRAPHY & HIGH CONTRAST
+   (Minimum ~18px everywhere, body ~21px, brighter muted text for projectors)
+   ========================================================================== */
+:root {
+  --mut: #c2d4cb !important;
+}
+
+html { font-size: 20px !important; }
+body { font-size: 1.05rem !important; line-height: 1.68 !important; }
+
+/* Keep big hero titles balanced at 20px root so they never overflow */
+.book-slogan-hero h1.book-hero-title { font-size: clamp(2.1rem, 4.0vw, 3.8rem) !important; }
+.bank-intro h1 { font-size: clamp(2.1rem, 4.4vw, 3.9rem) !important; }
+.carbon-hero h1 { font-size: clamp(2.3rem, 5.8vw, 4.8rem) !important; }
+.glossary-page .hev-hero h1 { font-size: clamp(2.3rem, 6.0vw, 5.0rem) !important; }
+
+/* Header & navigation */
+.site-header { padding: .85rem 4vw !important; gap: .85rem 1.2rem !important; }
+.site-header .brand { font-size: .88rem !important; }
+.site-header nav { font-size: .95rem !important; gap: clamp(.65rem, 1.2vw, 1.25rem) !important; flex-wrap: wrap !important; }
+.site-header .header-access { font-size: .86rem !important; padding: .6rem .9rem !important; }
+.note, .home-note { font-size: .94rem !important; color: #c7d8cf !important; }
+
+/* Leads, body copy & cards */
+.hero-lead, .bank-lead, .lead, .carbon-deck, .glossary-page .hev-lead {
+  font-size: clamp(1.12rem, 1.45vw, 1.32rem) !important;
+  line-height: 1.58 !important;
+}
+.hero-description, .bank-sublead, .carbon-intro, .glossary-page .hev-intro,
+.manifesto-copy p, .manifesto-copy .muted-copy, .bank-section-head > p,
+.bank-tier-heading > p:last-child, .carbon-context-copy p,
+.carbon-archive-heading > p, .carbon-entry-body > p, .carbon-details p,
+.glossary-page .hev-section-heading > p, .survey-form-page .survey-description,
+.portal-card p, .grid p, .elsinore-card p, .spravka, ul.l li, ol.l li, dd {
+  font-size: 1.02rem !important;
+  line-height: 1.7 !important;
+}
+
+/* Floor for ALL small labels, tags, quotes & footer (~18px min on desktop) */
+.portal-number, .portal-link, .experience-copy p, .bank-discreet-note,
+.bank-sim-badge, .bank-addons-title, .addon-item small, .bank-price-box,
+.sim-dossier-book, .sim-dossier-box span, .sim-dossier-go, .ti-fine-print,
+.carbon-timeline-track a, .carbon-section-label, .entry-meta, .entry-meta b,
+.entry-tag, .carbon-details summary, .glossary-page .hev-search-wrap label,
+.glossary-page #hev-count, .hev-filter-btn, .glossary-page .hev-term-number,
+.glossary-page .hev-tag, .glossary-page .hev-corporate-note > span,
+.quiz-progress, .survey-form-page .survey-back, .survey-form-page .survey-footnote,
+.catalog-table th, .catalog-table td small, .home-footer, .bank-footer, .carbon-footer,
+.quote-src, .hero-footnote, .book-slogan-hero .brain-caption {
+  font-size: .9rem !important;
+}
+
+.addon-item span, .tier small, .sim-dossier-desc, .sim-dossier-quote,
+.sim-dossier-box p, .ti-contract-details, .ti-reality-reveal,
+.glossary-page .hev-term dd, .glossary-page .hev-book-quote,
+.glossary-page .hev-proto-line, .glossary-page .hev-corporate-note p,
+.bar-head, .results-takeaway, .quiz-opt-btn, .quiz-feedback,
+.home-disclaimer p:last-child, .catalog-table {
+  font-size: .98rem !important;
+}
+
+.hero-primary, .hero-secondary, .bank-cta, .carbon-jump,
+.glossary-page .hev-back, .btn {
+  font-size: .94rem !important;
+}
+
+.glossary-page .hev-term dt { font-size: 1.12rem !important; }
+.result-card h3, .elsinore-card h4, dt { font-size: 1.08rem !important; }
+
+/* Mobile safeguard so 20px root doesn't feel cramped on phones */
+@media (max-width: 760px) {
+  html { font-size: 17px !important; }
+}
